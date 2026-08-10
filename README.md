@@ -24,6 +24,7 @@ An advanced Embedded and IoT assistive technology system designed to empower vis
     ">
     <source src="background.webm" type="video/webm">
 </video>
+<img width="400" height="800" alt="IMG-20260609-WA0211" src="https://github.com/user-attachments/assets/f3513e58-5d03-439e-9c32-36f95de09ee5" />
 
 [צפה בסרטון הדגמה מלא▶️](https://drive.google.com/file/d/1oJOh2oEkLcxeJAw4Td4r5sR430iCjHE8/view?usp=sharing)
 
